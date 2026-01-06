@@ -1,0 +1,119 @@
+{
+    "rentals": [
+        {
+            "id": 1,
+            "user_id": 1,
+            "device_id": 2,
+            "vendor_id": 1,
+            "device_name": "Dell PowerEdge Server",
+            "start_date": "2024-12-25",
+            "end_date": "2024-12-31",
+            "total_amount": 900.00,
+            "status": "active",
+            "payment_status": "paid",
+            "notes": "For AI training project",
+            "time_remaining": "02:45:00",
+            "health_status": "Healthy"
+        },
+        {
+            "id": 2,
+            "user_id": 1,
+            "device_id": 3,
+            "vendor_id": 2,
+            "device_name": "HP Workstation Z8",
+            "start_date": "2024-12-20",
+            "end_date": "2024-12-29",
+            "total_amount": 765.00,
+            "status": "active",
+            "payment_status": "paid",
+            "notes": "Video editing project",
+            "time_remaining": "18:30:00",
+            "health_status": "Healthy"
+        },
+        {
+            "id": 3,
+            "user_id": 2,
+            "device_id": 1,
+            "vendor_id": 1,
+            "device_name": "MacBook Pro M2",
+            "start_date": "2024-12-15",
+            "end_date": "2024-12-22",
+            "total_amount": 280.00,
+            "status": "completed",
+            "payment_status": "paid",
+            "notes": null,
+            "time_remaining": null,
+            "health_status": null
+        },
+        {
+            "id": 4,
+            "user_id": 1,
+            "device_id": 5,
+            "vendor_id": 2,
+            "device_name": "Magic Keyboard",
+            "start_date": "2024-12-28",
+            "end_date": "2025-01-05",
+            "total_amount": 40.00,
+            "status": "pending",
+            "payment_status": "pending",
+            "notes": "Accessory for MacBook",
+            "time_remaining": null,
+            "health_status": null
+        }
+    ],
+    "room_bookings": [
+        {
+            "id": 1,
+            "user_id": 1,
+            "room_name": "Innovation Lab A",
+            "room_type": "Innovation Lab",
+            "booking_date": "2024-12-30",
+            "start_time": "10:00",
+            "end_time": "14:00",
+            "attendees": 5,
+            "total_amount": 200.00,
+            "status": "confirmed",
+            "amenities": [
+                "Projector",
+                "Whiteboard",
+                "WiFi",
+                "Coffee"
+            ]
+        },
+        {
+            "id": 2,
+            "user_id": 1,
+            "room_name": "Conference Room B",
+            "room_type": "Conference",
+            "booking_date": "2024-12-31",
+            "start_time": "14:00",
+            "end_time": "16:00",
+            "attendees": 10,
+            "total_amount": 100.00,
+            "status": "pending",
+            "amenities": [
+                "Video Conferencing",
+                "Projector",
+                "WiFi"
+            ]
+        },
+        {
+            "id": 3,
+            "user_id": 2,
+            "room_name": "Training Room 1",
+            "room_type": "Training Room",
+            "booking_date": "2025-01-02",
+            "start_time": "09:00",
+            "end_time": "17:00",
+            "attendees": 20,
+            "total_amount": 500.00,
+            "status": "confirmed",
+            "amenities": [
+                "Computers",
+                "Projector",
+                "WiFi",
+                "Lunch Included"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,93 @@
+{
+    "users": [
+        {
+            "id": 1,
+            "full_name": "Jayanth Kumar",
+            "email": "jayanth@example.com",
+            "phone": "9876543210",
+            "aadhaar": "123456789012",
+            "password": "test123",
+            "role": "Student",
+            "is_verified": true,
+            "verification_status": "verified",
+            "profile_image": null,
+            "created_at": "2024-12-01 10:00:00"
+        },
+        {
+            "id": 2,
+            "full_name": "Priya Sharma",
+            "email": "priya@example.com",
+            "phone": "9876543211",
+            "aadhaar": "123456789013",
+            "password": "test123",
+            "role": "Freelancer",
+            "is_verified": true,
+            "verification_status": "verified",
+            "profile_image": null,
+            "created_at": "2024-12-05 14:30:00"
+        },
+        {
+            "id": 3,
+            "full_name": "Rahul Enterprises",
+            "email": "rahul@corporate.com",
+            "phone": "9876543212",
+            "aadhaar": "123456789014",
+            "password": "test123",
+            "role": "Corporate",
+            "is_verified": false,
+            "verification_status": "pending",
+            "profile_image": null,
+            "created_at": "2024-12-10 09:15:00"
+        }
+    ],
+    "vendors": [
+        {
+            "id": 1,
+            "company_name": "TechRent Solutions",
+            "owner_name": "Vikram Patel",
+            "email": "vikram@techrent.com",
+            "phone": "9988776655",
+            "gst_number": "29ABCDE1234F1ZK",
+            "password": "vendor123",
+            "is_verified": true,
+            "verification_status": "verified",
+            "rating": 4.8,
+            "total_rentals": 156,
+            "created_at": "2024-10-15 11:00:00"
+        },
+        {
+            "id": 2,
+            "company_name": "IT Equipment Hub",
+            "owner_name": "Sneha Reddy",
+            "email": "sneha@ithub.com",
+            "phone": "9988776656",
+            "gst_number": "29FGHIJ5678K2LM",
+            "password": "vendor123",
+            "is_verified": true,
+            "verification_status": "verified",
+            "rating": 4.5,
+            "total_rentals": 89,
+            "created_at": "2024-11-01 15:30:00"
+        }
+    ],
+    "admins": [
+        {
+            "id": 1,
+            "full_name": "Admin User",
+            "email": "admin@itflow.com",
+            "phone": "9000000001",
+            "password": "admin123",
+            "role": "super_admin",
+            "created_at": "2024-01-01 00:00:00"
+        },
+        {
+            "id": 2,
+            "full_name": "Manager User",
+            "email": "manager@itflow.com",
+            "phone": "9000000002",
+            "password": "manager123",
+            "role": "manager",
+            "created_at": "2024-06-15 10:00:00"
+        }
+    ]
+}

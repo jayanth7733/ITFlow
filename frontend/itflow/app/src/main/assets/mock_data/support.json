@@ -1,0 +1,107 @@
+{
+    "support_tickets": [
+        {
+            "id": 1,
+            "user_id": 1,
+            "vendor_id": null,
+            "ticket_number": "TK-8829",
+            "subject": "Laptop Overheating",
+            "description": "The MacBook Pro M2 is getting extremely hot during rendering tasks and shutting down unexpectedly.",
+            "category": "Hardware",
+            "priority": "high",
+            "status": "in_progress",
+            "assigned_engineer": "Rahul Sharma",
+            "engineer_rating": 4.8,
+            "engineer_eta": "15 mins",
+            "created_at": "2024-12-29 10:30:00",
+            "messages": [
+                {
+                    "sender": "engineer",
+                    "message": "I'm on my way. Please keep the device ready.",
+                    "timestamp": "2024-12-29 11:00:00"
+                },
+                {
+                    "sender": "user",
+                    "message": "Sure, thanks.",
+                    "timestamp": "2024-12-29 11:02:00"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "user_id": 1,
+            "vendor_id": null,
+            "ticket_number": "TK-8830",
+            "subject": "Software Installation Issue",
+            "description": "Unable to install required software on the workstation.",
+            "category": "Software",
+            "priority": "medium",
+            "status": "open",
+            "assigned_engineer": null,
+            "engineer_rating": null,
+            "engineer_eta": null,
+            "created_at": "2024-12-29 14:15:00",
+            "messages": []
+        },
+        {
+            "id": 3,
+            "user_id": 2,
+            "vendor_id": null,
+            "ticket_number": "TK-8825",
+            "subject": "Network Connectivity",
+            "description": "Server is not connecting to the network properly.",
+            "category": "Network",
+            "priority": "urgent",
+            "status": "resolved",
+            "assigned_engineer": "Vikram Singh",
+            "engineer_rating": 4.9,
+            "engineer_eta": null,
+            "created_at": "2024-12-28 09:00:00",
+            "messages": [
+                {
+                    "sender": "engineer",
+                    "message": "Issue resolved. It was a cable problem.",
+                    "timestamp": "2024-12-28 10:30:00"
+                }
+            ]
+        }
+    ],
+    "notifications": [
+        {
+            "id": 1,
+            "user_id": 1,
+            "title": "Rental Expiring Soon",
+            "message": "Your Dell PowerEdge Server rental expires in 2 days. Extend now to avoid interruption.",
+            "type": "warning",
+            "is_read": false,
+            "created_at": "2024-12-29 08:00:00"
+        },
+        {
+            "id": 2,
+            "user_id": 1,
+            "title": "Payment Successful",
+            "message": "Payment of ₹900 for Dell PowerEdge Server rental was successful.",
+            "type": "success",
+            "is_read": true,
+            "created_at": "2024-12-25 10:30:00"
+        },
+        {
+            "id": 3,
+            "user_id": 1,
+            "title": "Room Booking Confirmed",
+            "message": "Your booking for Innovation Lab A on Dec 30 is confirmed.",
+            "type": "info",
+            "is_read": false,
+            "created_at": "2024-12-28 15:00:00"
+        },
+        {
+            "id": 4,
+            "user_id": 1,
+            "title": "Engineer Assigned",
+            "message": "Rahul Sharma has been assigned to your ticket TK-8829.",
+            "type": "info",
+            "is_read": true,
+            "created_at": "2024-12-29 10:45:00"
+        }
+    ]
+}
